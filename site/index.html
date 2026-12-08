@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kesar Bakes | Eggless home-baked cakes, cookies and brownies in Indore</title>
+    <meta
+      name="description"
+      content="Kesar Bakes is a fictional eggless home bakery in Indore. See the menu and send an order enquiry."
+    >
+    <link rel="icon" href="images/kesar-bakes-mark.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="top">
+      <a class="brand" href="#top">
+        <img src="images/kesar-bakes-mark.svg" width="40" height="40" alt="">
+        <span>Kesar Bakes</span>
+      </a>
+      <nav aria-label="Main">
+        <a href="#menu">Menu</a>
+        <a href="#why">Why us</a>
+        <a href="#reviews">Reviews</a>
+        <a class="btn small" href="#enquiry">Enquire</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="hero-text">
+          <p class="open" id="open" role="status"></p>
+          <h1>Eggless bakes from our Indore kitchen</h1>
+          <p>Fresh every day, Tuesday to Sunday. Order on WhatsApp or send an enquiry.</p>
+          <p class="actions">
+            <a class="btn" href="#menu">See the menu</a>
+            <a class="btn ghost" href="#enquiry">Send an enquiry</a>
+          </p>
+        </div>
+        <div class="hero-pic">
+          <div class="sticker" aria-hidden="true">
+            <b>10% off</b>
+            <span>first order</span>
+            <i>FIRSTBITE</i>
+          </div>
+          <img
+            class="hero-img"
+            src="images/hero-1600.webp"
+            srcset="images/hero-800.webp 800w, images/hero-1600.webp 1600w"
+            sizes="(min-width: 900px) 55vw, 100vw"
+            width="1600"
+            height="900"
+            fetchpriority="high"
+            alt="Kesar pista cake, cookies, brownies and a cupcake on a wooden table"
+          >
+        </div>
+      </section>
+
+      <div class="strip" aria-label="Quick facts">
+        <ul>
+          <li>Eggless bakes</li>
+          <li>Custom cakes with 24 hours' notice</li>
+          <li>Free delivery within 5 km above ₹800</li>
+          <li>Open Tue to Sun, 10 am to 8 pm</li>
+        </ul>
+      </div>
+
+      <section class="menu" id="menu">
+        <h2>The menu</h2>
+        <p class="lead">Everything is eggless unless you ask otherwise.</p>
+        <div class="tabs" role="group" aria-label="Filter the menu">
+          <button type="button" class="tab" aria-pressed="true" data-filter="All">All</button>
+          <button type="button" class="tab" aria-pressed="false" data-filter="Cakes">Cakes</button>
+          <button type="button" class="tab" aria-pressed="false" data-filter="Cookies">Cookies</button>
+          <button
+            type="button"
+            class="tab"
+            aria-pressed="false"
+            data-filter="Brownies and cupcakes"
+          >
+            Brownies and cupcakes
+          </button>
+          <button
+            type="button"
+            class="tab"
+            aria-pressed="false"
+            data-filter="Healthy bakes"
+          >
+            Healthy bakes
+          </button>
+        </div>
+        <div class="grid" id="grid">
+          <article class="card" data-cat="Cakes">
+            <div class="pic">
+              <img
+                src="images/cakes.webp"
+                width="800"
+                height="600"
+                loading="lazy"
+                alt="Round cake with saffron glaze and chopped pistachios on a white plate"
+              >
+              <span class="tag">Eggless</span>
+            </div>
+            <div class="body">
+              <h3>Kesar pista cake (500 g)</h3>
+              <p>Saffron sponge layered with pistachio cream.</p>
+              <p class="meta"><span>Cakes</span><strong class="price">₹650</strong></p>
+              <button class="pick" type="button" data-item="Kesar pista cake (500 g)">
+                Enquire about this<span class="sr"> Kesar pista cake (500 g)</span>
+              </button>
+            </div>
+          </article>
+          <article class="card" data-cat="Cakes">
+            <div class="pic">
+              <img
+                src="images/cakes.webp"
+                width="800"
+                height="600"
+                loading="lazy"
+                alt="Round cake with saffron glaze and chopped pistachios on a white plate"
+              >
+              <span class="tag">Eggless</span>
+            </div>
+            <div class="body">
+              <h3>Chocolate truffle cake (500 g)</h3>
+              <p>Dark chocolate sponge with a smooth truffle glaze.</p>
+              <p class="meta"><span>Cakes</span><strong class="price">₹600</strong></p>
+              <button class="pick" type="button" data-item="Chocolate truffle cake (500 g)">
+                Enquire about this<span class="sr"> Chocolate truffle cake (500 g)</span>
+              </button>
+            </div>
+          </article>
+          <article class="card" data-cat="Cakes">
+            <div class="pic">
+              <img
+                src="images/cakes.webp"
+                width="800"
+                height="600"
+                loading="lazy"
+                alt="Round cake with saffron glaze and chopped pistachios on a white plate"
+              >
+              <span class="tag">Eggless</span>
+            </div>
+            <div class="body">
+              <h3>Custom birthday cake</h3>
+              <p>Your flavour, size and message. Order 24 hours ahead.</p>
+              <p class="meta">
+                <span>Cakes</span>
+                <strong class="price">from ₹1,200 per kg</strong>
+              </p>
+              <button class="pick" type="button" data-item="Custom birthday cake">
+                Enquire about this<span class="sr"> Custom birthday cake</span>
+              </button>
+            </div>
+          </article>
+          <article class="card" data-cat="Cookies">
+            <div class="pic">
+              <img
+                src="images/cookies.webp"
+                width="800"
+                height="600"
+                loading="lazy"
+                alt="Golden atta jaggery cookies and square millet crackers on a wooden board"
+              >
+              <span class="tag">Eggless</span>
+            </div>
+            <div class="body">
+              <h3>Atta jaggery cookies (250 g)</h3>
+              <p>Whole-wheat cookies sweetened with jaggery.</p>
+              <p class="meta"><span>Cookies</span><strong class="price">₹220</strong></p>
+              <button class="pick" type="button" data-item="Atta jaggery cookies (250 g)">
+                Enquire about this<span class="sr"> Atta jaggery cookies (250 g)</span>
+              </button>
+            </div>
+          </article>
+          <article class="card" data-cat="Cookies">
+            <div class="pic">
+              <img
+                src="images/cookies.webp"
+                width="800"
+                height="600"
+                loading="lazy"
+                alt="Golden atta jaggery cookies and square millet crackers on a wooden board"
+              >
+              <span class="tag">Eggless</span>
+            </div>
+            <div class="body">
+              <h3>Millet crackers (200 g)</h3>
+              <p>Crisp, lightly salted crackers made with millet flour.</p>
+              <p class="meta"><span>Cookies</span><strong class="price">₹180</strong></p>
+              <button class="pick" type="button" data-item="Millet crackers (200 g)">
+                Enquire about this<span class="sr"> Millet crackers (200 g)</span>
+              </button>
+            </div>
+          </article>
+          <article class="card" data-cat="Brownies and cupcakes">
+            <div class="pic">
+              <img
+                src="images/brownies-cupcakes.webp"
+                width="800"
+                height="600"
+                loading="lazy"
+                alt="Stack of brownies beside a cupcake with pink rose milk frosting"
+              >
+              <span class="tag">Eggless</span>
+            </div>
+            <div class="body">
+              <h3>Eggless brownies (box of 6)</h3>
+              <p>Fudgy squares with a crackly top.</p>
+              <p class="meta">
+                <span>Brownies and cupcakes</span>
+                <strong class="price">₹360</strong>
+              </p>
+              <button class="pick" type="button" data-item="Eggless brownies (box of 6)">
+                Enquire about this<span class="sr"> Eggless brownies (box of 6)</span>
+              </button>
+            </div>
+          </article>
+          <article class="card" data-cat="Brownies and cupcakes">
+            <div class="pic">
+              <img
+                src="images/brownies-cupcakes.webp"
+                width="800"
+                height="600"
+                loading="lazy"
+                alt="Stack of brownies beside a cupcake with pink rose milk frosting"
+              >
+              <span class="tag">Eggless</span>
+            </div>
+            <div class="body">
+              <h3>Rose milk cupcakes (box of 4)</h3>
+              <p>Soft vanilla cupcakes with rose milk frosting.</p>
+              <p class="meta">
+                <span>Brownies and cupcakes</span>
+                <strong class="price">₹320</strong>
+              </p>
+              <button class="pick" type="button" data-item="Rose milk cupcakes (box of 4)">
+                Enquire about this<span class="sr"> Rose milk cupcakes (box of 4)</span>
+              </button>
+            </div>
+          </article>
+          <article class="card" data-cat="Healthy bakes">
+            <div class="pic">
+              <img
+                src="images/banana-bread.webp"
+                width="800"
+                height="600"
+                loading="lazy"
+                alt="Loaf of banana bread with two slices cut in front"
+              >
+              <span class="tag">Eggless</span>
+            </div>
+            <div class="body">
+              <h3>Whole-wheat banana bread</h3>
+              <p>Moist loaf made with ripe bananas and whole-wheat flour.</p>
+              <p class="meta"><span>Healthy bakes</span><strong class="price">₹280</strong></p>
+              <button class="pick" type="button" data-item="Whole-wheat banana bread">
+                Enquire about this<span class="sr"> Whole-wheat banana bread</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="why" id="why">
+        <h2>Why choose us</h2>
+        <ul>
+          <li>
+            <h3>Eggless</h3>
+            <p>Everything is eggless unless you ask otherwise.</p>
+          </li>
+          <li>
+            <h3>Custom birthday cakes</h3>
+            <p>Order with 24 hours' notice.</p>
+          </li>
+          <li>
+            <h3>Free delivery</h3>
+            <p>Within 5 km on orders above ₹800.</p>
+          </li>
+          <li>
+            <h3>New here?</h3>
+            <p>Use code <strong>FIRSTBITE</strong> for 10% off your first order.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="reviews" id="reviews">
+        <h2>What customers say</h2>
+        <p class="lead">Sample reviews, written for this practice project.</p>
+        <div class="quotes">
+          <figure>
+            <blockquote>
+              <p>“The kesar pista cake was the star of my mother's birthday.”</p>
+            </blockquote>
+            <figcaption>Sample review</figcaption>
+          </figure>
+          <figure>
+            <blockquote>
+              <p>“Cookies that taste like home, and the delivery was on time.”</p>
+            </blockquote>
+            <figcaption>Sample review</figcaption>
+          </figure>
+          <figure>
+            <blockquote>
+              <p>“Ordered brownies for office twice in one week.”</p>
+            </blockquote>
+            <figcaption>Sample review</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="faq" id="faq">
+        <h2>Good to know</h2>
+        <details>
+          <summary>Is everything eggless?</summary>
+          <p>Yes, everything is eggless unless you ask otherwise.</p>
+        </details>
+        <details>
+          <summary>How much notice do custom cakes need?</summary>
+          <p>Custom birthday cakes need 24 hours' notice. They start from ₹1,200 per kg.</p>
+        </details>
+        <details>
+          <summary>Do you deliver?</summary>
+          <p>Delivery is free within 5 km on orders above ₹800.</p>
+        </details>
+        <details>
+          <summary>When are you open?</summary>
+          <p>Tuesday to Sunday, 10 am to 8 pm, in Indore.</p>
+        </details>
+        <details>
+          <summary>Is there a discount for new customers?</summary>
+          <p>Yes. Use code FIRSTBITE for 10% off your first order.</p>
+        </details>
+        <details>
+          <summary>Can I pay through this form?</summary>
+          <p>No. The form sends an enquiry only and never asks for payment details.</p>
+        </details>
+      </section>
+
+      <section class="enquiry" id="enquiry">
+        <div class="form-intro">
+          <h2>Send an order enquiry</h2>
+          <p>Tell us what you would like. We reply on WhatsApp within a day.</p>
+          <p>
+            Open Tuesday to Sunday, 10 am to 8 pm, Indore.<br>
+            Phone (sample): +91 10000 00000
+          </p>
+          <p>This form does not take payment.</p>
+        </div>
+        <form id="enq" name="enquiry" method="post" data-netlify="true" novalidate>
+          <input type="hidden" name="form-name" value="enquiry">
+          <p class="note">Fields marked <em>(required)</em> must be filled in.</p>
+
+          <div class="field">
+            <label for="name">Your name <em>(required)</em></label>
+            <input
+              id="name"
+              name="name"
+              type="text"
+              autocomplete="name"
+              required
+              minlength="2"
+              maxlength="60"
+            >
+            <p class="err" id="name-err" role="alert"></p>
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone (WhatsApp) <em>(required)</em></label>
+            <input
+              id="phone"
+              name="phone"
+              type="tel"
+              inputmode="tel"
+              autocomplete="tel"
+              required
+            >
+            <p class="err" id="phone-err" role="alert"></p>
+          </div>
+
+          <div class="field">
+            <label for="email">Email <em>(optional)</em></label>
+            <input id="email" name="email" type="email" autocomplete="email">
+            <p class="err" id="email-err" role="alert"></p>
+          </div>
+
+          <div class="field">
+            <label for="item">What would you like? <em>(required)</em></label>
+            <select id="item" name="item" required>
+              <option value="">Select an item</option>
+              <option data-price="650">Kesar pista cake (500 g)</option>
+              <option data-price="600">Chocolate truffle cake (500 g)</option>
+              <option>Custom birthday cake</option>
+              <option data-price="220">Atta jaggery cookies (250 g)</option>
+              <option data-price="180">Millet crackers (200 g)</option>
+              <option data-price="360">Eggless brownies (box of 6)</option>
+              <option data-price="320">Rose milk cupcakes (box of 4)</option>
+              <option data-price="280">Whole-wheat banana bread</option>
+            </select>
+            <p class="err" id="item-err" role="alert"></p>
+          </div>
+
+          <div class="field">
+            <label for="qty">Quantity <em>(required)</em></label>
+            <input
+              id="qty"
+              name="quantity"
+              type="number"
+              min="1"
+              max="20"
+              step="1"
+              value="1"
+              required
+              inputmode="numeric"
+            >
+            <p class="err" id="qty-err" role="alert"></p>
+          </div>
+
+          <div class="field">
+            <label for="date">Date needed <em>(required)</em></label>
+            <input id="date" name="date" type="date" required>
+            <p class="hint">Custom cakes need 24 hours' notice.</p>
+            <p class="err" id="date-err" role="alert"></p>
+          </div>
+
+          <fieldset class="field">
+            <legend>Delivery or pickup <em>(required)</em></legend>
+            <label class="radio">
+              <input type="radio" name="mode" value="Delivery" required>
+              Delivery
+            </label>
+            <label class="radio">
+              <input type="radio" name="mode" value="Pickup">
+              Pickup
+            </label>
+            <p class="hint">Free delivery within 5 km on orders above ₹800.</p>
+            <p class="err" id="mode-err" role="alert"></p>
+          </fieldset>
+
+          <div class="field" id="addr-wrap" hidden>
+            <label for="addr">Delivery address <em>(required for delivery)</em></label>
+            <textarea
+              id="addr"
+              name="address"
+              rows="3"
+              autocomplete="street-address"
+              maxlength="200"
+            ></textarea>
+            <p class="err" id="addr-err" role="alert"></p>
+          </div>
+
+          <div class="field">
+            <label for="code">Offer code <em>(optional)</em></label>
+            <input
+              id="code"
+              name="code"
+              type="text"
+              autocomplete="off"
+              autocapitalize="characters"
+              maxlength="20"
+            >
+            <p class="hint">New here? Use FIRSTBITE for 10% off your first order.</p>
+            <p class="err" id="code-err" role="alert"></p>
+          </div>
+
+          <div class="field">
+            <label for="msg">Message <em>(optional)</em></label>
+            <textarea id="msg" name="message" rows="3" maxlength="500"></textarea>
+          </div>
+
+          <div class="estimate" id="estimate" aria-live="polite" hidden></div>
+          <button class="btn" type="submit">Send enquiry</button>
+          <p class="status" id="status" role="status" tabindex="-1"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>Kesar Bakes is a fictional bakery created for an EdVyro practice project.</p>
+      <p>Open Tuesday to Sunday, 10 am to 8 pm · Indore</p>
+    </footer>
+    <a class="totop" href="#top" aria-label="Back to top">↑</a>
+    <script src="script.js"></script>
+  </body>
+</html>
